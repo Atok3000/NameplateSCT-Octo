@@ -58,6 +58,11 @@ Include the output of `/nsct errors`. For wrong-plate numbers also include `/nsc
 9. Class-specific popups (procs, execute ranges, combo points).
 10. Not tested together with MSBT; disable MSBT while using this addon.
 
+## Known Issues
+
+- **Overkill:** Overkill only shows in `/nsct test`. In real combat on 1.12, ClassicAPI does not send overkill data, so nothing will show. This is a 1.12 limitation, not a bug.
+- **Requires ClassicAPI + SuperWoW:** This addon will not work without ClassicAPI (for combat log) and SuperWoW (for nameplate GUIDs). Install those first.
+
 ## Credits
 
 Original addon can be found here: https://www.curseforge.com/wow/addons/nameplate-scrolling-combat-text
