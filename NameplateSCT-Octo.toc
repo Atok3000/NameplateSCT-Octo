@@ -1,0 +1,8 @@
+## Interface: 11200
+## Title: NameplateSCT-Octo
+## Notes: Combat numbers over enemy nameplates for OctoWoW / Turtle WoW 1.12. Standalone. /nsct
+## Author: Original by mpstark and Justwait; WotLK port by bkader (MIT); first 1.12 code by Meta AI; rewritten with Claude (AI)
+## Version: 2.7
+## OptionalDeps: ClassicAPI
+## SavedVariables: NameplateSCTOctoDB
+NameplateSCT-Octo.lua
