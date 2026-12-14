@@ -56,7 +56,7 @@ Include the output of `/nsct errors`. For wrong-plate numbers also include `/nsc
 7. Other players' totems can show their damage (the combat log does not say whose totem it is).
 8. Draggable scroll columns.
 9. Class-specific popups (procs, execute ranges, combo points).
-10. Not tested together with MSBT; disable MSBT while using this addon.
+10. Tested together with MSBT, no known issue so far.
 
 ## Known Issues
 
